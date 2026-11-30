@@ -108,8 +108,9 @@ I enjoy transforming ideas into functional products, exploring new technologies,
 
 | Role | Organization |
 |--------|--------|
-| Active Member | Quanta – AI & Data Science Club, Galgotias University |
+| Co-Ordinator | Quanta – AI & Data Science Club, Galgotias University |
 | Organizer & Anchor | QuantCraft 2026 – 24-hour National-Level Hackathon |
+| Organizer | Hack In Hills'26 - Manali |
 | Organizer | SPARKX 2.0 – Technical Exhibition |
 | Organizing Team | International Symposium on Artificial Intelligence |
 
