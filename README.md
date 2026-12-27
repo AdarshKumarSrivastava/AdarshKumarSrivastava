@@ -35,7 +35,7 @@ I enjoy transforming ideas into functional products, exploring new technologies,
 * 🌱 **Currently Learning:** Data Science, Generative AI, AI Automation, and System Design
 * 👯 **Looking To Collaborate On:** Web Development, MERN Stack, AI Projects, and Automation Software
 * 💬 **Ask Me About:** Full Stack Development, React, Next.js, Python, AI, and Tech
-* 😄 **Pronouns:** He/Him
+* 😄 **Pronouns:** Adarshhhh
 * ⚡ **Fun Fact:** I Love Tech and Tech Loves Me!
 
 ### Open To
